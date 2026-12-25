@@ -464,7 +464,7 @@ def coach_page():
     accounts = load_accounts()
     age = next(a["age"] for a in accounts if a["username"] == user["username"])
 
-    client = anthropic.Anthropic(api_key=st.secrets["CLAUDE_API_KEY"])
+    client = anthropic.Anthropic(api_key=st.secrets["ADD YOUR API KEY HERE"])
 
     intro_text = (
         f"Ask me anything about money — saving, spending, banks, investing, credit, debt, "
